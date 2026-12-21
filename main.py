@@ -1,7 +1,7 @@
 import os
 
 def main():
-    line = "If the moon gets to stay up playing outside without pajamas, my legal team demands equal rights."
+    line = "I not sleepy! My dinosaurs said bedtime is illegal and we have to eat snacks now."
     assert len(line) <= 120, f"Line exceeds 120 characters: {len(line)}"
     
     output_dir = "/output"
